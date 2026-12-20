@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+.venv/
+data/
+tools/
+results/
+local/
+*.pkl
+*.mzML
+*.xlsx
+*.csv
